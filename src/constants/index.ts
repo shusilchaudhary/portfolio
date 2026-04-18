@@ -51,19 +51,19 @@ export const navLinks: TNavLink[] = [
 
 const services: TService[] = [
   {
-    title: "Web Developer",
+    title: "Performance Marketer",
     icon: web,
   },
   {
-    title: "React Native Developer",
+    title: "AI Automation Expert",
     icon: mobile,
   },
   {
-    title: "Backend Developer",
+    title: "Full-Stack Developer",
     icon: backend,
   },
   {
-    title: "Content Creator",
+    title: "Content Creator & Voice Artist",
     icon: creator,
   },
 ];
@@ -125,55 +125,29 @@ const technologies: TTechnology[] = [
 
 const experiences: TExperience[] = [
   {
-    title: "React.js Developer",
-    companyName: "Starbucks",
+    title: "Digital Marketing Lead",
+    companyName: "San Marina Education Consultancy",
     icon: starbucks,
     iconBg: "#383E56",
-    date: "March 2020 - April 2021",
+    date: "Jan 2024 - Present",
     points: [
-      "Developing and maintaining web applications using React.js and other related technologies.",
-      "Collaborating with cross-functional teams including designers, product managers, and other developers to create high-quality products.",
-      "Implementing responsive design and ensuring cross-browser compatibility.",
-      "Participating in code reviews and providing constructive feedback to other developers.",
+      "Architected and shipped a full website rebuild in Next.js + Sanity CMS, reducing page load time by ~40% and increasing mobile engagement.",
+      "Implemented combined SEO, AEO & GEO strategy that grew organic sessions by 35% within 3 months of launch.",
+      "Planned and managed Meta & Google Ads campaigns across ₹10,000/mo budget; achieved CPA of ₹8, generating 122 qualified student leads per month.",
+      "Built automated reporting dashboards connecting ad platform APIs to Google Sheets, cutting weekly reporting time from 4 hrs to 20 min.",
     ],
   },
   {
-    title: "React Native Developer",
-    companyName: "Tesla",
-    icon: tesla,
-    iconBg: "#E6DEDD",
-    date: "Jan 2021 - Feb 2022",
-    points: [
-      "Developing and maintaining web applications using React.js and other related technologies.",
-      "Collaborating with cross-functional teams including designers, product managers, and other developers to create high-quality products.",
-      "Implementing responsive design and ensuring cross-browser compatibility.",
-      "Participating in code reviews and providing constructive feedback to other developers.",
-    ],
-  },
-  {
-    title: "Web Developer",
-    companyName: "Shopify",
-    icon: shopify,
-    iconBg: "#383E56",
-    date: "Jan 2022 - Jan 2023",
-    points: [
-      "Developing and maintaining web applications using React.js and other related technologies.",
-      "Collaborating with cross-functional teams including designers, product managers, and other developers to create high-quality products.",
-      "Implementing responsive design and ensuring cross-browser compatibility.",
-      "Participating in code reviews and providing constructive feedback to other developers.",
-    ],
-  },
-  {
-    title: "Full stack Developer",
-    companyName: "Meta",
+    title: "AI Content Creator & Voice Artist",
+    companyName: "Freelance - Fiverr, Voice123, Voices.com",
     icon: meta,
     iconBg: "#E6DEDD",
-    date: "Jan 2023 - Present",
+    date: "2023 - 2024",
     points: [
-      "Developing and maintaining web applications using React.js and other related technologies.",
-      "Collaborating with cross-functional teams including designers, product managers, and other developers to create high-quality products.",
-      "Implementing responsive design and ensuring cross-browser compatibility.",
-      "Participating in code reviews and providing constructive feedback to other developers.",
+      "Delivered AI-driven UGC video and voiceover projects for 30+ international clients across e-learning, SaaS, and DTC brands.",
+      "Maintained 4.9 average rating on Fiverr with five-star reviews; achieved repeat engagement rate of ~20%.",
+      "Managed full production pipeline - scripting, AI generation, post-production, delivery - within 48-hour turnaround SLAs.",
+      "Specialized in conversion-focused ad scripts that improved client click-through rates by an average of 43%.",
     ],
   },
 ];
