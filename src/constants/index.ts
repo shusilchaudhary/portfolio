@@ -49,19 +49,19 @@ export const navLinks: TNavLink[] = [
 
 const services: TService[] = [
   {
-    title: "Performance Marketer",
+    title: "Full-Stack Developer",
     icon: web,
   },
   {
-    title: "AI Automation Expert",
-    icon: mobile,
-  },
-  {
-    title: "Full-Stack Developer",
+    title: "Laravel & PHP Expert",
     icon: backend,
   },
   {
-    title: "Content Creator & Voice Artist",
+    title: "React & Node.js",
+    icon: mobile,
+  },
+  {
+    title: "Digital Marketing Lead",
     icon: creator,
   },
 ];
@@ -123,29 +123,32 @@ const technologies: TTechnology[] = [
 
 const experiences: TExperience[] = [
   {
-    title: "Digital Marketing Lead",
-    companyName: "San Marina Education Consultancy",
+    title: "Full-Stack Developer",
+    companyName: "Code Comma Tech",
     icon: starbucks,
     iconBg: "#383E56",
-    date: "Jan 2024 - Present",
+    date: "2024 - 2026",
     points: [
-      "Architected and shipped a full website rebuild in Next.js + Sanity CMS, reducing page load time by ~40% and increasing mobile engagement.",
-      "Implemented combined SEO, AEO & GEO strategy that grew organic sessions by 35% within 3 months of launch.",
-      "Planned and managed Meta & Google Ads campaigns across ₹10,000/mo budget; achieved CPA of ₹8, generating 122 qualified student leads per month.",
-      "Built automated reporting dashboards connecting ad platform APIs to Google Sheets, cutting weekly reporting time from 4 hrs to 20 min.",
+      "Architect and delivered 30+ full-stack production projects — e-commerce, SaaS, consultancy, restaurant, portfolio and service platforms — over a 2-year tenure.",
+      "Built a complete e-commerce platform (catalog, cart, checkout, payment gateway, admin dashboard) deployed live on Vercel.",
+      "Acquired 10+ clients via cold outreach — restaurants, consultancies, small businesses — managing the full lifecycle from lead to delivery.",
+      "Full stack: Laravel / PHP and Node.js / Express.js backends, React.js frontends, MySQL, PostgreSQL and MongoDB.",
+      "Integrated third-party APIs (payments, maps, social auth, CMS) and optimised codebases for performance.",
+      "Collaborated with designers, PMs and clients in an agile team, consistently delivering on time.",
     ],
   },
   {
-    title: "AI Content Creator & Voice Artist",
-    companyName: "Freelance - Fiverr, Voice123, Voices.com",
+    title: "Digital Marketing Lead",
+    companyName: "San Marina Education Consultancy",
     icon: meta,
     iconBg: "#E6DEDD",
     date: "2023 - 2024",
     points: [
-      "Delivered AI-driven UGC video and voiceover projects for 30+ international clients across e-learning, SaaS, and DTC brands.",
-      "Maintained 4.9 average rating on Fiverr with five-star reviews; achieved repeat engagement rate of ~20%.",
-      "Managed full production pipeline - scripting, AI generation, post-production, delivery - within 48-hour turnaround SLAs.",
-      "Specialized in conversion-focused ad scripts that improved client click-through rates by an average of 43%.",
+      "Rebuilt company website in Next.js + Sanity CMS, reducing page load by ~40% — www.sanmarina.edu.np.",
+      "Implemented SEO, AEO & GEO strategy that grew organic sessions by 35% within 3 months.",
+      "Managed Meta & Google Ads at Rs.10,000/mo; CPA of Rs.18, generating 122 qualified leads/month.",
+      "Built automated ad-reporting dashboards via Google Sheets API — cut reporting from 4 hrs to 20 min.",
+      "Coordinated data-driven content calendars with branch managers across 4 offices.",
     ],
   },
 ];
@@ -179,16 +182,58 @@ const testimonials: TTestimonial[] = [
 
 const projects: TProject[] = [
   {
-    name: "Car Rent",
+    name: "E-Commerce Platform",
     description:
-      "Web-based platform that allows users to search, book, and manage car rentals from various providers, providing a convenient and efficient solution for transportation needs.",
+      "Full e-commerce platform with product catalog, cart, checkout flow, payment gateway integration, and a complete admin dashboard. Deployed live on Vercel.",
     tags: [
       {
-        name: "react",
+        name: "laravel",
         color: "blue-text-gradient",
       },
       {
-        name: "mongodb",
+        name: "react",
+        color: "green-text-gradient",
+      },
+      {
+        name: "mysql",
+        color: "pink-text-gradient",
+      },
+    ],
+    image: carrent,
+    sourceCodeLink: "https://github.com/shusilchaudhary",
+  },
+  {
+    name: "SaaS Web Application",
+    description:
+      "Multi-tenant SaaS platform with user authentication, subscription billing, and REST API backend. Built with Node.js / Express.js and React.js frontend.",
+    tags: [
+      {
+        name: "nodejs",
+        color: "blue-text-gradient",
+      },
+      {
+        name: "postgresql",
+        color: "green-text-gradient",
+      },
+      {
+        name: "typescript",
+        color: "pink-text-gradient",
+      },
+    ],
+    image: jobit,
+    sourceCodeLink: "https://github.com/shusilchaudhary",
+  },
+  {
+    name: "Consultancy & Business Sites",
+    description:
+      "Collection of production websites for consultancies, restaurants and small businesses — built in Next.js and Laravel with CMS integration, SEO optimization and third-party APIs.",
+    tags: [
+      {
+        name: "nextjs",
+        color: "blue-text-gradient",
+      },
+      {
+        name: "sanity-cms",
         color: "green-text-gradient",
       },
       {
@@ -196,50 +241,8 @@ const projects: TProject[] = [
         color: "pink-text-gradient",
       },
     ],
-    image: carrent,
-    sourceCodeLink: "https://github.com/",
-  },
-  {
-    name: "Job IT",
-    description:
-      "Web application that enables users to search for job openings, view estimated salary ranges for positions, and locate available jobs based on their current location.",
-    tags: [
-      {
-        name: "react",
-        color: "blue-text-gradient",
-      },
-      {
-        name: "restapi",
-        color: "green-text-gradient",
-      },
-      {
-        name: "scss",
-        color: "pink-text-gradient",
-      },
-    ],
-    image: jobit,
-    sourceCodeLink: "https://github.com/",
-  },
-  {
-    name: "Trip Guide",
-    description:
-      "A comprehensive travel booking platform that allows users to book flights, hotels, and rental cars, and offers curated recommendations for popular destinations.",
-    tags: [
-      {
-        name: "nextjs",
-        color: "blue-text-gradient",
-      },
-      {
-        name: "supabase",
-        color: "green-text-gradient",
-      },
-      {
-        name: "css",
-        color: "pink-text-gradient",
-      },
-    ],
     image: tripguide,
-    sourceCodeLink: "https://github.com/",
+    sourceCodeLink: "https://github.com/shusilchaudhary",
   },
 ];
 

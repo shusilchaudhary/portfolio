@@ -14,6 +14,11 @@ type TConfig = {
     name: string;
     p: string[];
   };
+  social: {
+    github: string;
+    linkedin: string;
+    instagram: string;
+  };
   contact: {
     form: {
       name: {
@@ -46,7 +51,12 @@ export const config: TConfig = {
   },
   hero: {
     name: "Shusil Chaudhary",
-    p: ["I build systems that feed the funnels", "from Next.js storefronts to n8n pipelines"],
+    p: ["I build systems that ship fast and scale.", "Full-Stack Developer | Laravel · React · Node.js · PHP"],
+  },
+  social: {
+    github: "https://github.com/shusilchaudhary",
+    linkedin: "https://www.linkedin.com/in/shusilchaudhary",
+    instagram: "https://www.instagram.com/chy_shusil/",
   },
   contact: {
     p: "Get in touch",
@@ -67,7 +77,7 @@ export const config: TConfig = {
     about: {
       p: "Introduction",
       h2: "Overview.",
-      content: `I'm a technical marketer with a rare overlap of performance advertising, full-stack development, and AI workflow automation. I build the systems that feed the funnels — from Next.js storefronts to n8n pipelines — and measure everything with data.`,
+      content: `Full-Stack Developer with 2 years at Code Comma Tech, shipping 30+ production projects. Expert in Laravel, PHP, React.js, Node.js, Express.js, MongoDB, PostgreSQL and MySQL. Built and deployed a full e-commerce platform with admin dashboard on Vercel. Acquired 10+ clients via cold outreach. I build systems that ship fast and scale.`,
     },
     experience: {
       p: "What I have done so far",
@@ -80,7 +90,7 @@ export const config: TConfig = {
     works: {
       p: "My work",
       h2: "Projects.",
-      content: `The following projects showcase my skills and experience through real-world examples of my work. They reflect my ability to merge performance marketing with technical execution.`,
+      content: `The following projects showcase my skills and experience through real-world examples of my work. Each project represents a production system — from e-commerce platforms and SaaS apps to consultancy and restaurant sites — built and shipped with Laravel, React.js, Node.js and more.`,
     },
   },
 };
